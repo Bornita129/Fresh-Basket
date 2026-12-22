@@ -261,8 +261,8 @@ pages.index = function (app) {
     '<input type="text" name="q" placeholder="Search for rice, egg, chicken..." aria-label="Search products">' +
     '<button type="submit" class="btn">Search</button></form>' +
     '<p class="hero-links"><a href="recipes.html">See all meal prep recipes</a></p></div>' +
-   '<div class="hero-pics" aria-hidden="true"><span><img src="images/products/tomato.jpg" alt=""></span><span><img src="images/products/egg.jpg" alt=""></span><span><img src="images/products/carrot.jpg" alt=""></span><span><img src="images/products/miniket-rice.jpg" alt=""></span><span><img src="images/products/banana.jpg" alt=""></span><span><img src="images/products/onion.jpg" alt=""></span></div></section>' +
-
+   <span><img src="images/products/miniket-rice.jpg" alt=""></span><span><img src="images/products/banana.jpg" alt=""></span><span><img src="images/products/onion.jpg" alt=""></span></div></section>' +
+   '<div class="hero-pics" aria-hidden="true"><span><img src="images/products/Tomato.jpg" alt=""></span><span><img src="images/products/Egg.jpg" alt=""></span><span><img src="images/products/Carrot.jpg" alt=""></span><span><img src="images/products/Miniket-Rice.jpg" alt=""></span><span><img src="images/products/Banana.jpg" alt=""></span><span><img src="images/products/Onion.jpg" alt=""></span></div></section>' +
     '<section id="categories"><h2>Shop by category</h2><div class="cat-grid">' + cats + '</div></section>' +
 
     '<section id="recipes"><div class="section-head"><h2>Meal prep</h2><a href="recipes.html">View all recipes</a></div>' +
