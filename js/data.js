@@ -34,7 +34,7 @@ var CATEGORIES = [
 
 var PRODUCTS = [
  {"id": 1, "cat": 1, "name": "Potato", "unit": "1 kg", "price": 45, "image": "Potato.jpg"},
- {"id": 2, "cat": 1, "name": "Onion", "unit": "1 kg", "price": 70, "image": "0nion.jpg"},
+ {"id": 2, "cat": 1, "name": "Onion", "unit": "1 kg", "price": 70, "image": "Onion.jpg"},
  {"id": 3, "cat": 1, "name": "Tomato", "unit": "500 g", "price": 40, "image": "Tomato.jpg"},
  {"id": 4, "cat": 1, "name": "Carrot", "unit": "500 g", "price": 45, "image": "Carrot.jpg"},
  {"id": 5, "cat": 1, "name": "Green Chili", "unit": "100 g", "price": 20, "image": "Green-Chili.jpg"},
@@ -50,7 +50,7 @@ var PRODUCTS = [
  {"id": 15, "cat": 3, "name": "Egg", "unit": "1 dozen", "price": 140, "image": "Egg.jpg"},
  {"id": 16, "cat": 3, "name": "Milk", "unit": "1 liter", "price": 95, "image": "Milk.jpg"},
  {"id": 17, "cat": 3, "name": "Butter", "unit": "100 g", "price": 110, "image": "Butter.jpg"},
- {"id": 18, "cat": 3, "name": "Cheese Slice", "unit": "200 g", "price": 260, "image": "Cheese-slice.jpg"},
+ {"id": 18, "cat": 3, "name": "Cheese Slice", "unit": "200 g", "price": 260, "image": "Cheese-Slice.jpg"},
  {"id": 19, "cat": 3, "name": "Yogurt", "unit": "500 g", "price": 90, "image": "Yogurt.jpg"},
  {"id": 20, "cat": 4, "name": "Chicken", "unit": "1 kg", "price": 220, "image": "Chicken.jpg"},
  {"id": 21, "cat": 4, "name": "Rui Fish", "unit": "1 kg", "price": 380, "image": "Rui-Fish.jpg"},
